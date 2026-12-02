@@ -22,8 +22,8 @@ const db = firebase.database();
 
 const CONFIG = {
     drivers: {
-        day: ["MARIO", "CLEYBSON", "RÉGIO", "MARCELO A", "JULIO","QUEM LEU E GAY", "CLAUDIO","JOSIMAR", "LUIZ CARLOS RODRIGUES", "GILSOMAR", "PAULO RICARDO", "ELMARI", "MARLON", "ROBERTO C", "RODRIGO", "CLOVIS", "LUIZ HENRIQUE","ELIZEL GOMES"],
-        night: ["ELCIDES", "MARCONI", "MILTON", "MAYKEL", "JAMERSON", "BRUNO"]
+        day: ["MARIO", "CLEYBSON", "RÉGIO", "MARCELO A", "JULIO", "IVALDO", "CLAUDIO","JOSIMAR", "LUIZ CARLOS RODRIGUES", "GILSOMAR", "PAULO RICARDO", "ELMARI", "MARLON", "ROBERTO C", "RODRIGO", "CLOVIS", "LUIZ HENRIQUE","ELIZEL GOMES"],
+        night: ["ELCIDES", "MARCONI", "MILTON", "MAYKEL", "JAMERSON", "BRUNO", "FREDERICO"]
     },
     colors: ['#2563eb', '#16a34a', '#d97706', '#9333ea', '#db2777', '#dc2626', '#0891b2', '#ea580c']
 };
